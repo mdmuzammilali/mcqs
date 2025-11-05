@@ -1,0 +1,47 @@
+.home-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.title {
+  color: #222;
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.button-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.quiz-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  transition: 0.25s;
+}
+
+.quiz-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+}
+
+/* Custom Colors */
+.mongo {
+  background: #4caf50;
+}
+
+.mui {
+  background: #0288d1;
+}
+
+.react {
+  background: #61dafb;
+  color: #111;
+}
